@@ -189,6 +189,9 @@ footer a { color: var(--muted); }
 .subline { font-size: 18px; color: var(--body); margin: 14px 0 24px; }
 .badge { display: inline-block; line-height: 0; border-radius: 9px; }
 .badge img { display: block; width: 162px; height: 54px; }
+/* Google's badge file has transparent padding round the badge; the negative margin trims it so the visible badge is 54px tall like Apple's. */
+.intro .badge { margin: 6px; }
+.badge-play img { width: 207px; height: 80px; margin: -13px; }
 @media (min-width: 760px) {
   .headline { font-size: 48px; }
   .subline { font-size: 20px; }
